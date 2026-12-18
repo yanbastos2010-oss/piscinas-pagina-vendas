@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50 Projetos de Piscinas Econômicas com Caixa-d’Água e Deck</title>
+  <style>
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url(assets/poppins-400.7d93459d8658.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 500;
+      font-display: swap;
+      src: url(assets/poppins-500.cd36de204aca.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 600;
+      font-display: swap;
+      src: url(assets/poppins-600.f4e80d9dfd37.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url(assets/poppins-700.9338e65fc077.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Poppins';
+      font-style: normal;
+      font-weight: 800;
+      font-display: swap;
+      src: url(assets/poppins-800.60bf0aba6526.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    :root {
+      --bg-white: #ffffff;
+      --turquoise: #00b4d8;
+      --turquoise-dark: #0096c7;
+      --turquoise-soft: #e0f7fa;
+      --navy: #0a2540;
+      --text-body: #475569;
+      --border-soft: #e2e8f0;
+      --shadow-sm: 0 4px 20px rgba(10, 37, 64, 0.05);
+      --shadow-md: 0 10px 30px rgba(10, 37, 64, 0.08);
+      --shadow-highlight: 0 14px 36px rgba(0, 180, 216, 0.16);
+      --radius-md: 16px;
+      --radius-lg: 22px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Barra de Urgência */
+    .urgency-bar {
+      background-color: var(--navy);
+      color: #ffffff;
+      text-align: center;
+      padding: 12px 16px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      box-shadow: 0 2px 10px rgba(10, 37, 64, 0.12);
+    }
+
+    .urgency-bar span {
+      color: var(--turquoise);
+    }
+
+    /* Layout Base */
+    section {
+      background-color: var(--bg-white);
+      padding: 56px 20px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-align: center;
+      margin-bottom: 36px;
+      line-height: 1.25;
+    }
+
+    /* Botões */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 340px;
+      padding: 16px 28px;
+      background-color: var(--turquoise);
+      color: #ffffff;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 20px rgba(0, 180, 216, 0.28);
+    }
+
+    .btn:hover {
+      background-color: var(--turquoise-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(0, 180, 216, 0.35);
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+      box-shadow: none;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--navy);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(10, 37, 64, 0.18);
+    }
+
+    /* Placeholders para imagens não fornecidas */
+    .media-placeholder {
+      background-color: #f8fafc;
+      border: 2px dashed #cbd5e1;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 24px;
+    }
+
+    /* 01. Hero */
+    .hero {
+      padding-top: 44px;
+      padding-bottom: 64px;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-body);
+      max-width: 640px;
+    }
+
+    .hero-mockup-img {
+      width: 100%;
+      max-width: 540px;
+      height: auto;
+      border-radius: var(--radius-md);
+      margin: 8px 0;
+      display: block;
+    }
+
+    /* 02. Carrossel em Loop (2 fileiras: em cima e embaixo) */
+    .carousel-wrapper {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      padding: 8px 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .carousel-track {
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      animation: carouselLoop 22s linear infinite;
+    }
+
+    .carousel-track.reverse {
+      animation: carouselLoopReverse 22s linear infinite;
+    }
+
+    .carousel-wrapper:hover .carousel-track {
+      animation-play-state: paused;
+    }
+
+    @keyframes carouselLoop {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    @keyframes carouselLoopReverse {
+      0% {
+        transform: translateX(-50%);
+      }
+      100% {
+        transform: translateX(0);
+      }
+    }
+
+    .carousel-item {
+      width: 220px;
+      flex-shrink: 0;
+      aspect-ratio: 210 / 297;
+      overflow: hidden;
+    }
+
+    .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Grids de Cards */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* 03. Benefícios */
+    .benefit-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background-color: var(--turquoise-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text-body);
+    }
+
+    /* 04. Diferentes Espaços (2x2 com badge no canto) */
+    .spaces-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .spaces-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .space-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .space-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .space-item:hover img {
+      transform: scale(1.03);
+    }
+
+    .space-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background-color: rgba(10, 37, 64, 0.85);
+      backdrop-filter: blur(4px);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    }
+
+    /* 05. Bônus */
+    .bonus-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .bonus-card .bonus-img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .bonus-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bonus-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background-color: var(--turquoise-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .bonus-header h3 {
+      margin-bottom: 0;
+    }
+
+    .bonus-price {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bonus-price del {
+      color: #dc2626;
+      text-decoration: line-through;
+      text-decoration-color: #dc2626;
+      text-decoration-thickness: 2px;
+      font-weight: 600;
+    }
+
+    .bonus-price strong {
+      color: #16a34a;
+      font-weight: 800;
+    }
+
+    /* 06. Planos */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      max-width: 900px;
+      margin: 0 auto;
+      align-items: stretch;
+    }
+
+    .plan-card {
+      background-color: #ffffff;
+      border: 1.5px solid var(--border-soft);
+      border-radius: 24px;
+      padding: 40px 30px 34px;
+      box-shadow: 0 10px 30px rgba(10, 37, 64, 0.06);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 38px rgba(10, 37, 64, 0.1);
+    }
+
+    .plan-card.featured {
+      border: 2.5px solid var(--turquoise);
+      box-shadow: 0 18px 44px rgba(0, 180, 216, 0.18);
+      background: linear-gradient(180deg, #f4fcfe 0%, #ffffff 28%);
+    }
+
+    .plan-card.featured:hover {
+      box-shadow: 0 22px 50px rgba(0, 180, 216, 0.24);
+    }
+
+    .plan-badge {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, var(--turquoise-dark), var(--turquoise));
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 7px 20px;
+      border-radius: 999px;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(0, 180, 216, 0.35);
+    }
+
+    .plan-header {
+      text-align: center;
+      padding-bottom: 22px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .plan-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .plan-price {
+      font-size: 2.85rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .plan-price .currency {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .plan-card.featured .plan-price {
+      color: var(--turquoise-dark);
+    }
+
+    .plan-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 32px;
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      font-size: 0.95rem;
+      color: var(--text-body);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      line-height: 1.45;
+    }
+
+    .plan-features li.disabled {
+      color: #94a3b8;
+    }
+
+    .plan-icon {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .plan-icon.check {
+      background-color: #dcfce7;
+      color: #16a34a;
+    }
+
+    .plan-icon.cross {
+      background-color: #fee2e2;
+      color: #dc2626;
+    }
+
+    .plan-card .btn {
+      max-width: 100%;
+    }
+
+    /* 07. FAQ Acordeão */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background-color: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: #ffffff;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-family: 'Poppins', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      color: var(--turquoise);
+      font-weight: 700;
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+    }
+
+    .faq-answer-inner {
+      padding: 0 24px 20px;
+      font-size: 0.95rem;
+      color: var(--text-body);
+    }
+
+    /* 08. Rodapé */
+    footer {
+      background-color: var(--bg-white);
+      border-top: 1px solid var(--border-soft);
+      padding: 40px 20px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-body);
+    }
+
+    .footer-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--navy);
+      font-weight: 500;
+    }
+
+    .footer-links a {
+      color: var(--navy);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--turquoise-dark);
+      text-decoration: underline;
+    }
+
+    /* Responsividade Desktop */
+    @media (min-width: 768px) {
+      section {
+        padding: 72px 24px;
+      }
+
+      .section-title {
+        font-size: 2.15rem;
+        margin-bottom: 44px;
+      }
+
+      .hero h1 {
+        font-size: 2.75rem;
+      }
+
+      .hero p {
+        font-size: 1.15rem;
+      }
+
+      .carousel-item {
+        flex: 0 0 38%;
+      }
+
+      .carousel-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .plans-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .carousel-item {
+        flex: 0 0 31%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE URGÊNCIA -->
+  <div class="urgency-bar">
+    OFERTA DISPONÍVEL APENAS HOJE • <span id="dynamic-date">18/12/2026</span>
+  </div>
+
+  <!-- 01. HERO -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>50 Projetos de Piscinas Econômicas com Caixa-d’Água e Deck</h1>
+      <p>
+        Planeje sua própria área de lazer com projetos ilustrados, plantas com medidas, listas de materiais e diferentes modelos de piscinas para construir gastando menos.
+      </p>
+      <img
+        src="assets/mockup-1080.0acb3ec786c5.webp" width="1080" height="1080"
+        srcset="assets/mockup-432.49552ee49aab.webp 432w, assets/mockup-720.a7ec98e036a2.webp 720w, assets/mockup-1080.0acb3ec786c5.webp 1080w"
+        sizes="(max-width: 579px) calc(100vw - 40px), 540px"
+       
+        alt="50 Projetos de Piscinas Econômicas com Caixa-d’Água e Deck"
+        class="hero-mockup-img"
+        fetchpriority="high"
+        decoding="async"
+      />
+      <a href="#planos" class="btn">QUERO MEUS PROJETOS</a>
+    </div>
+  </section>
+
+  <!-- 02. VEJA ALGUNS DOS PROJETOS -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Veja Alguns dos Projetos</h2>
+      <div class="carousel-wrapper">
+        <!-- Fileira de cima (embaralhada) -->
+        <div class="carousel-track" id="carousel-track">
+          <div class="carousel-item"><img src="assets/p9-440.491ec14b29c4.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p3-440.435fd53a9442.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p14-440.56d6206691d6.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p6-440.ca8f43c9ca21.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p11-440.b27c91be105f.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p1-440.183ecffe7039.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p15-440.b70bde339b48.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <!-- Cópia para loop contínuo -->
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p9-440.491ec14b29c4.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p3-440.435fd53a9442.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p14-440.56d6206691d6.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p6-440.ca8f43c9ca21.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p11-440.b27c91be105f.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p1-440.183ecffe7039.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p15-440.b70bde339b48.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+        </div>
+
+        <!-- Fileira de baixo (embaralhada) -->
+        <div class="carousel-track reverse">
+          <div class="carousel-item"><img src="assets/p12-440.7627b466e7df.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p4-440.cb118917f2ea.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p8-440.4e7bb6a53b0f.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p2-440.5987d31bf2e8.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p13-440.0336408c499d.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p7-440.214e3c9a89a1.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p5-440.f50dfa54474c.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <div class="carousel-item"><img src="assets/p10-440.2e7b8d9d9aea.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="Projeto de piscina com deck" decoding="async" /></div>
+          <!-- Cópia para loop contínuo -->
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p12-440.7627b466e7df.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p4-440.cb118917f2ea.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p8-440.4e7bb6a53b0f.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p2-440.5987d31bf2e8.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p13-440.0336408c499d.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p7-440.214e3c9a89a1.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p5-440.f50dfa54474c.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+          <div class="carousel-item" aria-hidden="true"><img src="assets/p10-440.2e7b8d9d9aea.webp" width="440" height="622" loading="lazy" fetchpriority="low" alt="" decoding="async" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. POR QUE ESCOLHER NOSSO MATERIAL? -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Por que escolher nosso material?</h2>
+      <div class="grid-4">
+        <div class="card">
+          <div class="benefit-icon">💰</div>
+          <h3>Planeje gastando menos</h3>
+          <p>Conheça alternativas econômicas e organize os materiais antes de iniciar a construção.</p>
+        </div>
+        <div class="card">
+          <div class="benefit-icon">📐</div>
+          <h3>Não comece do zero</h3>
+          <p>Tenha 50 projetos reunidos em um único material para facilitar seu planejamento.</p>
+        </div>
+        <div class="card">
+          <div class="benefit-icon">🏡</div>
+          <h3>Escolha o modelo ideal</h3>
+          <p>Encontre diferentes tamanhos, formatos de decks e estilos de acabamento para seu espaço.</p>
+        </div>
+        <div class="card">
+          <div class="benefit-icon">📋</div>
+          <h3>Projetos detalhados</h3>
+          <p>Consulte plantas com medidas, listas de materiais e detalhes de montagem e acabamento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. DIFERENTES PROJETOS PARA DIFERENTES ESPAÇOS -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Diferentes projetos para diferentes espaços</h2>
+      <div class="spaces-grid">
+        <div class="space-item">
+          <img src="assets/espaco1-800.6e85f99c4cbf.webp" width="800" height="600" loading="lazy" alt="Piscinas para quintais pequenos" decoding="async" />
+          <span class="space-badge">Piscinas para quintais pequenos</span>
+        </div>
+        <div class="space-item">
+          <img src="assets/espaco2-800.c63464faa5b9.webp" width="800" height="600" loading="lazy" alt="Piscinas para áreas gourmet" decoding="async" />
+          <span class="space-badge">Piscinas para áreas gourmet</span>
+        </div>
+        <div class="space-item">
+          <img src="assets/espaco3-800.dc545955911f.webp" width="800" height="600" loading="lazy" alt="Piscinas para sítios e chácaras" decoding="async" />
+          <span class="space-badge">Piscinas para sítios e chácaras</span>
+        </div>
+        <div class="space-item">
+          <img src="assets/espaco4-800.36f0004560bb.webp" width="800" height="600" loading="lazy" alt="Piscinas com cascatas" decoding="async" />
+          <span class="space-badge">Piscinas com cascatas</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. RECEBA TAMBÉM 3 BÔNUS EXCLUSIVOS -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Receba também 3 bônus exclusivos</h2>
+      <div class="grid-3">
+        <div class="card bonus-card">
+          <img src="assets/bonus1-620.dd3d0fe2ec18.webp" width="620" height="620" loading="lazy" alt="Bônus 01 — 20 Projetos de Pergolados de Madeira" class="bonus-img" decoding="async" />
+          <h3>BÔNUS 01 — 20 Projetos de Pergolados de Madeira</h3>
+          <p>Conheça diferentes modelos de pergolados para complementar sua piscina e criar espaços de descanso, sombra e lazer.</p>
+          <p class="bonus-price"><del>R$ 19,90</del> por <strong>GRÁTIS</strong></p>
+        </div>
+        <div class="card bonus-card">
+          <img src="assets/bonus2-620.7c32f3704c41.webp" width="620" height="620" loading="lazy" alt="Bônus 02 — 20 Projetos de Áreas Gourmet Econômicas" class="bonus-img" decoding="async" />
+          <h3>BÔNUS 02 — 20 Projetos de Áreas Gourmet Econômicas</h3>
+          <p>Tenha acesso a diferentes propostas de áreas gourmet para complementar sua piscina e criar um ambiente de convivência ainda mais completo.</p>
+          <p class="bonus-price"><del>R$ 24,90</del> por <strong>GRÁTIS</strong></p>
+        </div>
+        <div class="card bonus-card">
+          <img src="assets/bonus3-620.322a53d78fa5.webp" width="620" height="620" loading="lazy" alt="Bônus 03 — Guia de Paisagismo para Áreas de Piscina" class="bonus-img" decoding="async" />
+          <h3>BÔNUS 03 — Guia de Paisagismo para Áreas de Piscina</h3>
+          <p>Descubra ideias de plantas, iluminação, revestimentos e decoração para deixar sua área de lazer mais bonita e aconchegante.</p>
+          <p class="bonus-price"><del>R$ 17,90</del> por <strong>GRÁTIS</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. ESCOLHA SEU PLANO -->
+  <section id="planos">
+    <div class="container">
+      <h2 class="section-title">Escolha seu plano</h2>
+      <div class="plans-grid">
+        <!-- Plano Básico -->
+        <div class="plan-card">
+          <div class="plan-header">
+            <h3 class="plan-name">PLANO BÁSICO</h3>
+            <div class="plan-price"><span class="currency">R$</span> 17,90</div>
+          </div>
+          <ul class="plan-features">
+            <li>
+              <span class="plan-icon check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>50 Projetos de Piscinas Econômicas com Caixa-d’Água e Deck</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Garantia de 7 dias</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Acesso digital e vitalício</span>
+            </li>
+            <li class="disabled">
+              <span class="plan-icon cross" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              </span>
+              <span>Bônus exclusivos</span>
+            </li>
+          </ul>
+          <a href="https://ggcheckout.app/checkout/v5/EMmaUnFjMFDufwzzUrDz3z" class="btn btn-outline" target="_blank" rel="noopener noreferrer">QUERO O PLANO BÁSICO</a>
+        </div>
+
+        <!-- Plano Completo -->
+        <div class="plan-card featured">
+          <div class="plan-badge">MAIS COMPLETO</div>
+          <div class="plan-header">
+            <h3 class="plan-name">PLANO COMPLETO</h3>
+            <div class="plan-price"><span class="currency">R$</span> 27,90</div>
+          </div>
+          <ul class="plan-features">
+            <li>
+              <span class="plan-icon check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>50 Projetos de Piscinas Econômicas com Caixa-d’Água e Deck</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Garantia de 7 dias</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span>Acesso digital e vitalício</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">🎁</span>
+              <span>BÔNUS 01 — 20 Projetos de Pergolados de Madeira</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">🎁</span>
+              <span>BÔNUS 02 — 20 Projetos de Áreas Gourmet Econômicas</span>
+            </li>
+            <li>
+              <span class="plan-icon check" aria-hidden="true">🎁</span>
+              <span>BÔNUS 03 — Guia de Paisagismo para Áreas de Piscina</span>
+            </li>
+          </ul>
+          <a href="https://ggcheckout.app/checkout/v5/w87g9g60D24Sssw78a1qqL" class="btn" target="_blank" rel="noopener noreferrer">QUERO O PLANO COMPLETO</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. PERGUNTAS FREQUENTES -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Perguntas Frequentes</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Como vou receber o material?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Após a confirmação do pagamento, você receberá o material em formato digital PDF.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Os projetos possuem medidas e listas de materiais?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim! Os projetos apresentam plantas com medidas, listas de materiais necessários, detalhes de montagem e acabamento.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Existem projetos para espaços pequenos?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim! O material reúne diferentes modelos para quintais pequenos, jardins, áreas gourmet, sítios e chácaras.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Preciso ter experiência com construção?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Não para consultar o material. Os projetos são ilustrados e organizados para facilitar a compreensão e o planejamento. A execução deve contar com avaliação profissional adequada.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Posso imprimir os projetos?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim! Você pode acessar o material pelo celular, computador ou tablet e imprimir as páginas que desejar.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>O pagamento é mensal?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Não! Você realiza apenas um pagamento pelo plano escolhido.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>O material possui garantia?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim! Você tem 7 dias de garantia após a compra para solicitar o reembolso caso não esteja satisfeito com o material.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. RODAPÉ -->
+  <footer>
+    <div class="footer-inner">
+      <p>© 2026 — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Data dinâmica no fuso horário de Brasília (DD/MM/AAAA)
+    (function updateBrasiliaDate() {
+      const dateEl = document.getElementById('dynamic-date');
+      if (!dateEl) return;
+      const now = new Date();
+      const formatted = new Intl.DateTimeFormat('pt-BR', {
+        timeZone: 'America/Sao_Paulo',
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric'
+      }).format(now);
+      dateEl.textContent = formatted;
+    })();
+
+    // Carrossel horizontal
+    (function initCarousel() {
+      const track = document.getElementById('carousel-track');
+      const prevBtn = document.getElementById('prev-btn');
+      const nextBtn = document.getElementById('next-btn');
+      if (!track || !prevBtn || !nextBtn) return;
+
+      const scrollAmount = () => track.clientWidth * 0.75;
+
+      prevBtn.addEventListener('click', () => {
+        track.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
+      });
+
+      nextBtn.addEventListener('click', () => {
+        track.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
+      });
+    })();
+
+    // Acordeão FAQ
+    (function initFaq() {
+      const items = document.querySelectorAll('.faq-item');
+      items.forEach((item) => {
+        const btn = item.querySelector('.faq-question');
+        const answer = item.querySelector('.faq-answer');
+        btn.addEventListener('click', () => {
+          const isOpen = item.classList.contains('active');
+
+          items.forEach((other) => {
+            other.classList.remove('active');
+            other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            other.querySelector('.faq-answer').style.maxHeight = null;
+          });
+
+          if (!isOpen) {
+            item.classList.add('active');
+            btn.setAttribute('aria-expanded', 'true');
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
