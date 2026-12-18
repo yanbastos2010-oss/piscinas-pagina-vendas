@@ -3,7 +3,7 @@
   "framework": null,
   "headers": [
     {
-      "source": "/assets/:file(.*\\.(webp|woff2))",
+      "source": "/assets/:path*",
       "headers": [
         {
           "key": "Cache-Control",
