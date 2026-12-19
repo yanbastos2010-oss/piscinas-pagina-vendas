@@ -671,8 +671,12 @@
         font-size: 1.15rem;
       }
 
+      .carousel-track {
+        padding-inline-end: 20px;
+      }
+
       .carousel-item {
-        flex: 0 0 38%;
+        width: clamp(166px, 20vw, 220px);
       }
 
       .carousel-btn {
@@ -707,10 +711,6 @@
     @media (min-width: 1024px) {
       .grid-4 {
         grid-template-columns: repeat(4, 1fr);
-      }
-
-      .carousel-item {
-        flex: 0 0 31%;
       }
     }
   </style>
