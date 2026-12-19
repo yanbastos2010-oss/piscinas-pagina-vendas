@@ -275,12 +275,6 @@
       gap: 20px;
     }
 
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
-
     .card {
       background-color: #ffffff;
       border: 1px solid var(--border-soft);
@@ -368,51 +362,50 @@
     }
 
     /* 05. Bônus */
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      max-width: 350px;
+      margin: 0 auto;
+    }
+
     .bonus-card {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto auto 1fr auto;
+      gap: 6px;
+      padding: 12px;
     }
 
     .bonus-card .bonus-img {
       width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: contain;
-      border-radius: 12px;
+      max-width: 182px;
+      height: auto;
+      justify-self: center;
+      border-radius: 8px;
       display: block;
     }
 
-    .bonus-header {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .bonus-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background-color: var(--turquoise-soft);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.15rem;
-      flex-shrink: 0;
-    }
-
-    .bonus-header h3 {
+    .bonus-card h3 {
       margin-bottom: 0;
+      font-size: 0.95rem;
+      line-height: 1.35;
     }
 
-    .bonus-price {
-      margin-top: auto;
-      padding-top: 8px;
-      font-size: 1rem;
+    .bonus-card p {
+      font-size: 0.875rem;
+      line-height: 1.45;
+    }
+
+    .bonus-card .bonus-price {
+      align-self: end;
       font-weight: 600;
       color: var(--navy);
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 0 6px;
     }
 
     .bonus-price del {
@@ -692,8 +685,18 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
-      .grid-3 {
-        grid-template-columns: repeat(3, 1fr);
+      .bonus-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 880px;
+      }
+
+      .bonus-card {
+        gap: 8px;
+        padding: 14px;
+      }
+
+      .bonus-card .bonus-img {
+        max-width: 190px;
       }
 
       .plans-grid {
@@ -846,7 +849,7 @@
   <section>
     <div class="container">
       <h2 class="section-title">Receba também 3 bônus exclusivos</h2>
-      <div class="grid-3">
+      <div class="bonus-grid">
         <div class="card bonus-card">
           <img src="assets/bonus1-620.dd3d0fe2ec18.webp" width="620" height="620" loading="lazy" alt="Bônus 01 — 20 Projetos de Pergolados de Madeira" class="bonus-img" decoding="async" />
           <h3>BÔNUS 01 — 20 Projetos de Pergolados de Madeira</h3>
